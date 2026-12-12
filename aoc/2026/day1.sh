@@ -49,3 +49,4 @@ echo "$multiply"
  #    sort -nr |
  #    head -n 3 |
  #    awk 'BEGIN {p=1} {p *= $2} END {print p}'
+# sort input.txt | uniq -c| sort -nr | tail -n3 | awk 'BEGIN {p=1} {p *= } END {print p}'
